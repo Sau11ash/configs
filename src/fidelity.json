@@ -1,0 +1,50 @@
+{
+  "version": 4,
+  "rules": [
+    {
+      "domain_suffix": [
+        "fidelity.com",
+        "fidelityinvestments.com",
+        "fidelity",
+        "fmr.com",
+        "netbenefits.com",
+        "401k.com",
+        "mysavingsatwork.com",
+        "fidelityworkplace.com",
+        "myfidelitysolutions.com",
+        "fidelitydebitcard.com",
+        "fidelityrewards.com",
+        "fidelitydigitalassets.com",
+        "fidelitycharitable.org",
+        "charitablegift.com",
+        "wealthscape.com",
+        "wealthscapeinvestor.com",
+        "streetscape.com",
+        "mystreetscape.com",
+        "fidelityevents.com",
+        "fidelitylabs.com",
+        "fidelitystocktransfer.com",
+        "fidelityprivateshares.com",
+        "finicity.com",
+        "emaplan.com",
+        "ddp.akoya.com"
+      ],
+      "domain": [
+        "fidelity.app.link",
+        "online1.elancard.com",
+        "www.myvisacardportal.com",
+        "tools.inviteeducation.com",
+        "fwc.widen.net",
+        "d24wuq6o951i2g.cloudfront.net",
+        "h-5h8i3ud8.online-metrix.net",
+        "h64.online-metrix.net",
+        "cdn.cookielaw.org",
+        "www.glancecdn.net",
+        "storage.glancecdn.net",
+        "d10lse0r9n7r80.cloudfront.net",
+        "d1xbuscas8tetl.cloudfront.net",
+        "d296je7bbdd650.cloudfront.net"
+      ]
+    }
+  ]
+}
